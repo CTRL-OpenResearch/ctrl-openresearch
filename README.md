@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Concordia Turbulence Research Laboratory">
+  <img src="assets/CTRL_Banner.png" width="100%" alt="Concordia Turbulence Research Laboratory">
 </p>
 
 <p align="center">
